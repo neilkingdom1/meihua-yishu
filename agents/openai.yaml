@@ -1,0 +1,4 @@
+interface:
+  display_name: "梅花易数"
+  short_description: "梅花易数起卦、卦爻深解与纳音五行补意"
+  default_prompt: "Use $meihua-yishu to 起卦并结合卦辞、爻辞、象意和纳音五行做分析。"
